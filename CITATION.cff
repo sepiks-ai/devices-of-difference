@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this archive when using the formal proofs or reproducibility materials."
+title: "The evolution of endogenous correlation in symmetric games — Lean proofs and reproducibility materials"
+authors:
+  - family-names: Harrald
+    given-names: Paul G.
+version: "v8"
+type: software
+repository-code: "https://github.com/sepiks-ai/devices-of-difference"
+abstract: "Lean 4 formalisation of the ten labelled mathematical results in manuscript v8, with the verification report, numerical checks and figure generation code."
+keywords:
+  - evolutionary game theory
+  - signalling
+  - evolutionary stability
+  - Lean 4
