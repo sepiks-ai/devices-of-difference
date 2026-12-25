@@ -1,11 +1,12 @@
-# Devices of Difference
-## The Evolutionary Advantage of Distinguishing One Another
+# The evolution of endogenous correlation in symmetric games
 
-Paul G. Harrald · Research materials for manuscript 7.2
+Paul G. Harrald · Research materials for manuscript v8
 
 [Lean proofs](DevicesV6.lean) · [Result-by-result guide](V6_Lean_Report.md) · [Verification log](verification.log)
 
-The formalisation covers four main theorems, Theorem A, three propositions and two corollaries. The proofs retain the v6 identifiers because the formal statements were unchanged in v7.2. The later illustrative eye-colour calculation is outside the formalisation.
+The formalisation covers four main theorems, Theorem A, three propositions and two corollaries. The proofs retain the v6 identifiers because the formal statements were unchanged through v8. The later illustrative eye-colour calculation is outside the formalisation.
+
+The original project title was *Devices of Difference*. The Lean source and log retain that title to preserve the verified checksum. The numerical examples are unchanged from v7.
 
 ### Check the proofs
 

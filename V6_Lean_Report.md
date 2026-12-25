@@ -1,4 +1,4 @@
-# Devices of Difference · v6
+# The evolution of endogenous correlation in symmetric games · v8
 ## Lean verification register
 
 The ten labelled results in Paul G. Harrald’s manuscript are formalised in DevicesV6.lean. Search for each declaration below within the Devices namespace. The final commands report the axioms used by 21 declarations, including the main results and supporting constructions.

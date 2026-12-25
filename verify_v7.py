@@ -1,4 +1,4 @@
-"""Numerical illustrations for Devices of Difference v7. Python 3, standard library.
+"""Numerical illustrations for The evolution of endogenous correlation in symmetric games (v8). Python 3, standard library.
 These calculations test examples and identities, not the universal theorems.
 """
 from fractions import Fraction as F
