@@ -4,10 +4,10 @@ title: "The evolution of endogenous correlation in symmetric games — Lean proo
 authors:
   - family-names: Harrald
     given-names: Paul G.
-version: "v8"
+version: "v9"
 type: software
 repository-code: "https://github.com/sepiks-ai/devices-of-difference"
-abstract: "Lean 4 formalisation of the ten labelled mathematical results in manuscript v8, with the verification report, numerical checks and figure generation code."
+abstract: "Lean 4 proofs for manuscript v9, including the comparison of cyclic signals with repeated announcements in Corollary 3, with verification logs, numerical checks and code for all five figures."
 keywords:
   - evolutionary game theory
   - signalling

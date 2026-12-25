@@ -1,0 +1,7 @@
+'Comparison.everyFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Comparison.strictTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Comparison.finiteTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Comparison.threeRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Comparison.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Comparison.odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+5ee56fdf2bf977a541307d5fb8bcbdd87ad0c43d42df4ce8e09dbfaef8876a15  Comparison.lean
