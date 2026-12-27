@@ -1,0 +1,22 @@
+Figure 1, collision probabilities, cost and inherited colours OK
+Section 2 and Appendix A OK
+Unequal tasks, demands, attrition and quadratic shifts OK
+Figures 2 and 3, affine maximum and hawk-dove deviations OK
+H 5/4 round 1 payoff 0.826558265583 cutoff 1.90805902
+H 5/4 round 2 payoff 0.949601493745 cutoff 3.24657522
+H 5/4 round 3 payoff 0.992759318517 cutoff 4.30612152
+H 5/4 round 4 payoff 0.999801772542 cutoff 4.54834270
+H 5/4 round 5 payoff 0.999999843072 cutoff 4.55554984
+H 2 round 1 payoff 0.933333333333 cutoff 1.47058824
+H 2 round 2 payoff 0.996078431373 cutoff 1.65369650
+H 2 round 3 payoff 0.999984740978 cutoff 1.66661580
+H 2 round 4 payoff 0.999999999767 cutoff 1.66666667
+H 2 round 5 payoff 1.000000000000 cutoff 1.66666667
+k 2 payoff 1/2 margin 5/14 deviation coefficient -5/7
+k 3 payoff 2/3 margin 1/7 deviation coefficient -3/14
+k 4 payoff 3/4 margin 1/28 deviation coefficient -1/21
+k 5 payoff 4/5 margin -1/35 deviation coefficient 1/28
+k 6 payoff 5/6 margin -1/14 deviation coefficient 3/35
+k 7 payoff 6/7 margin -5/49 deviation coefficient 5/42
+k 8 payoff 7/8 margin -1/8 deviation coefficient 1/7
+k 9 payoff 8/9 margin -1/7 deviation coefficient 9/56

@@ -1,6 +1,6 @@
 # The evolution of endogenous correlation in symmetric games
 
-Paul G. Harrald · Research materials for manuscript v9
+Paul G. Harrald · Research materials for manuscript v9.3
 
 [Lean proofs](DevicesV6.lean) · [Result-by-result guide](V6_Lean_Report.md) · [Verification log](verification.log)
 
@@ -39,3 +39,14 @@ ChatGPT assisted with the Lean formalisation, numerical checks and figure code. 
 Run `python3 comparison_figure.py` to regenerate Figure 4 (comparison.pdf). Run `python3 check_entry.py` for exact checks of the entry example.
 
 Run `lake env lean Comparison.lean` after the dependency setup above. Comparison.lean is independent of the v8 proof file. See comparison.log for the axiom reports and source hash. The namespace Comparison defines w by the announcement recursion and W by the cycle payoff. odds proves the power identity. finiteTest proves the finite comparison with positive denominators cleared. limit proves convergence. strictTest compares W to L. everyFinite proves the weak threshold for strict dominance at all finite horizons. threeRatio proves the square-root cutoff. The input payoff formulae and the interpretation as strategic behaviour are outside this supplementary Lean proof.
+
+### Version 9.3 maintenance release
+
+See the [change log](CHANGELOG.md). To reproduce the [independent numerical audit](audit.py), install SymPy in your Python environment and run the following from the repository root with assertions enabled.
+
+```sh
+python3 audit.py > reproduced.txt
+diff -u results.txt reproduced.txt
+```
+
+The [reference output](results.txt) records the numerical checks. The audit uses exact arithmetic before formatting the printed decimal values. A displayed value rounded to 1 may be strictly below 1. The audit is separate from the Lean proofs.
